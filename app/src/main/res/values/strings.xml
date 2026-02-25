@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Unit Converter</string>
+
+    <string-array name="categories">
+        <item>Length</item>
+        <item>Weight</item>
+        <item>Temperature</item>
+    </string-array>
+
+    <string-array name="length_units">
+        <item>Meter to Kilometer</item>
+        <item>Kilometer to Meter</item>
+        <item>Centimeter to Meter</item>
+    </string-array>
+
+    <string-array name="weight_units">
+        <item>Kilogram to Gram</item>
+        <item>Gram to Kilogram</item>
+        <item>Kilogram to Pound</item>
+    </string-array>
+
+    <string-array name="temp_units">
+        <item>Celsius to Fahrenheit</item>
+        <item>Fahrenheit to Celsius</item>
+    </string-array>
+</resources>
